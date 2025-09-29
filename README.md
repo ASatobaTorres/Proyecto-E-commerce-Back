@@ -1,0 +1,48 @@
+# 🛒 Proyecto E-commerce
+
+Este es un proyecto de tienda en línea desarrollado como ejercicio académico. Permite a los usuarios registrarse, iniciar sesión, visualizar productos, realizar compras mediante un carrito y generar órdenes de compra.
+
+---
+
+## 🔧 Funcionalidades principales
+
+- Registro e inicio de sesión de usuarios
+- Visualización de productos
+- Carrito de compras (una unidad por producto)
+- Generación de órdenes de compra
+- Panel de administración para gestionar productos y stock
+
+---
+
+## 🗃️ Modelo de Datos
+
+El sistema se basa en las siguientes entidades principales:
+
+- Usuario
+- Producto
+- Orden de Compra
+- Detalle de Compra
+
+Relaciones:
+- Un usuario puede tener varias órdenes
+- Una orden puede contener varios productos
+- Cada detalle de compra se asocia a un producto
+
+---
+
+## 🚀 Cómo ejecutar el proyecto
+
+1. Clonar el repositorio
+2. Configurar la base de datos
+3. Instalar dependencias
+4. Ejecutar el servidor
+
+---
+
+## 📌 Nota
+
+Este proyecto está en desarrollo...
+
+
+link visual: 
+https://viewer.diagrams.net/?tags=%7B%7D&lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=Diagrama%20sin%20t%C3%ADtulo.drawio&dark=auto#R%3Cmxfile%3E%3Cdiagram%20name%3D%22P%C3%A1gina-1%22%20id%3D%227PNFbEVG7sDtdCmXDoON%22%3E7V1tc%2BI2EP41fGzHsjGYjwnkrjfNTTJ56bWfMoqtgHvGYoRISH99ZSMHjByQHKy49WYyCZLFYmuf3ce7WoueN56vvzK8mH2nEUl6rhOte96k57rIHQXiX9bzuunp94ebjimLIzlo23Eb%2F0NkpyN7V3FElqWBnNKEx4tyZ0jTlIS81IcZoy%2FlYU80KX%2FqAk%2BJ0nEb4kTt%2FRFHfLbpDdzhtv83Ek9nxSejwWhzZI6LwfJKljMc0ZedLu%2Bi540ZpXzzar4ekySbvGJeNu%2F78s7RtxNjJOU6b8B%2F3NH7BzwfzvGPn9%2BuF%2Bv5FP3iy5N7xslKXvH97f3ZzberW3nW%2FLWYCnEBi%2Bwlx49Z1%2FmSY8alxjxHdAgdcBynhIkOlLeTBC%2BWcT58ko%2BYxUl0iV%2FpiheCitb5U5wkY5pQln%2Ba9xSEJAzzj2H0J9k58hj4fT%2BTps6AnJRnwjhZ73TJGflK6Jxw9iqGyKMDef0SncV0vGxVjQokznbVXGgZS3hN3yRvNSBeSCWYKAQpCjmsiJsMU%2BczyuJ%2FsulP5EzvKidvv8TzBKcCrDja6zqnuXE6ylzH6YywONMNpws5IiFPXL58pJzTuWwwOTlOpd4jRhd3mE1JMWRX2SlNMzgtaJzyfDr9c%2FErZn3s%2FOr3fHHFY9FG27b4zYYzPqapOGMBuUwswUv%2BQpa8EhiHwX8cLhIfniY%2B3jzQyeHhKvC4%2Fv1dgIgZ4DFOboRjxOk0N9oZnyfSPF9mMSe3CxxmQ1%2BE%2B96YcOZG8VZ170GCill7SnKHNoujiKTVWjVDTo4Bwi6eyQYKyECZ%2Bra%2Fo73CunSVJ4VtZ9RYGk7EBaaYC7NbpdFSQcTbeX4AJJ4Ckjh6WC1XmMUUwGIGlnVZtTvaDoJTYkdHmg3s9IF%2F2ss%2FBW6P8o%2FfFP%2F4%2BvDolEPpa6vyGF8cUF0N9tmTZsODDBSIpHT%2ByAgAxQwohsxTGzc60mzgZgjM017mGQ4%2BO%2FIJgHkOmg3EPf5IgUhIGSMQ8xgCpWMxz0BNggLztIZ5RkNN5hk0xDwDg5RslxzKQF%2BVx7jigOpqMM%2BeNBseRE3LZoshDC9Jb%2Bz1zhEGxJghxpCCagNIR5oNAKkpW6Cg1lAQcj1NDnKb4iCDtGynPIqnrctjrHFAdTU4aE%2BaDReipmajmJEwjGkKWDHDiiH71IaOjjQb0FFTtsA%2B7WGfvq%2FJPv2m2McgNdspjzLQ1uUxvjiguhrssyfNhgtR07M8XlCoOqgHF0MCqo0eHWkW0IOKkpUdhJBoSm5lU7jdGZ3SFCcX295zlp0PKZhlO%2BaS5hrNNPM34fxVMhJecVqGl1AXe%2F0ze7%2Fw8bL5lxSXNybrUqtgLFXfMkW0pCsWkgMXGhQ1rAUvvTsjjnTw2TQchAojCebxMymdyMkpIFCTYFcsMynXiTJMjel8wd7PclTVjLob2j5hzWgUOM7Qy%2FqF1N1a0vxH8RTiyJnvOP2DKjUwVr9cTIpc3WpS1FTYGKh5Kbixa%2BjGLtAHjASILj6K7MPp4aFmnaCatGw4Znd2hso7cmenIc0CNwdq6imOHujG%2BQNUTKCy7r1n96OTIkdHmg3kGBQLAvvYZp%2B%2Bbk67qXXVQM06fQH2KRnOx9mn%2FsqqhjQbPkRNPcGzDHXBYsg%2FtbGjI80GdgxKBoF%2FbPNP8Qjl50U%2FarkgOJRds4HYp3BkOxB5IuEMqnkMcdKxwGcED3G3mHhG6qJKNfE4DRFPcQJAPO%2BYzceJ54DqahDPnjQbHkTNzHKaOQbAiRFODImnNmx0pNlYR3XUG5brm6vJ%2Ffju6jAD9Zpemxs4eISGPYO1OXcyHDgNrc25I83sV3M7vSAH7hKs3SVsDeO%2FszqHHPU%2BAZbn9mzn45VX9WNUDWlWfH7ldi8LRqNVyCFHaooXw9Kr2vDRkWYFPrDjS5tp6NOX6ZADe74csRx4ABI5sOvLiaDSsScfkQP7vrSZfz59mQ45sPPLEcuBIAg56mJuRJYhixfw%2FGMNvHQtCEJq3hRIqD0kpL1kFzRFQgg2gTliOR8noQPKq0FCe9KseBE1YbtgJIRCRWOoGPJPbeToSLOCHNj%2Fpc38o%2F0oX3NREIIdYI6YDkRBCKmp2iWn4U9AiiFSOhf%2FwA4wreafz18FQrAHzBHTgVUghNRUbTzHU%2FKwYlC6aIqWri0EITWFO7m4O7u8vBCdk%2BzP%2BOr79c3ZYWLaI6EGChmx4%2BQFi9qFjN7QccbjSpAYl6X03b1CRqciMulXFTL2GwtNXEie2rt5eLOSDxUyViGkudjVVZOnUMi4Zztmdw8nDUJ0pNkggMJtlAsZIyI8RAJ1JKZwWZeVW4ocTpr80BJnBT%2BQRG0zD1XFsJU81FgM66o5VNhxZM92Ps5D9aPYlgQirppFhR2vaoLFlIVqg0dLnBX0QCq1zSxUVc9oORpSM6nAQnu2A9EQcityqfBYV228dDAcMtjfCIjIOhFV1TRWElFjNY2eQd62W25FX5nHiKN%2BTWNLKtM8NXcb4pTHkTB%2BAIsZWEw5qDZ4tMRZQY%2Ba0gUOag8HVdY12o2GPIOkbaf8ypvpQCyEPDVxuymsf1ilMYetgGtgpnvxUH%2BogOR%2F%2BR1Dvu53DBVbJ7bkK4aQ73dDQcU3Rhz%2FEqiC0RvXkGgySvmuxQlnOPtOI5KN%2BBc%3D%3C%2Fdiagram%3E%3C%2Fmxfile%3E
